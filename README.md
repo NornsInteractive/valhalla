@@ -8,7 +8,7 @@
 
 Valhalla 是基于 Flutter 开发的远程服务器管理客户端，主要面向 Windows 和 Android。通过 SSH 连接服务器，在一个应用中使用终端、管理文件与容器、查看系统状态，以及访问远端 AI Agent 和 NAS 媒体库。
 
-[官网](https://norns.cc.cd) · [微软商店](https://apps.microsoft.com/store/detail/9MZ8ML12WH8R?cid=DevShareMCLPCS) · [GitHub 下载](https://github.com/NornsInteractive/valhalla/releases) · [项目文档](docs/README.md) · [问题反馈](https://github.com/NornsInteractive/valhalla/issues)
+[官网](https://norns.cc.cd) · [微软商店](https://apps.microsoft.com/store/detail/9MZ8ML12WH8R?cid=DevShareMCLPCS) · [APKPure](https://apkpure.com/p/com.norns.valhalla) · [GitHub 下载](https://github.com/NornsInteractive/valhalla/releases) · [项目文档](docs/README.md) · [问题反馈](https://github.com/NornsInteractive/valhalla/issues)
 
 ## 主要功能
 
@@ -35,17 +35,18 @@ Windows 版支持单实例启动，重复打开时恢复现有窗口。顶部工
 
 ## 下载与安装
 
-最新 Android／Linux 包为 [v1.0.15](https://github.com/NornsInteractive/valhalla/releases/tag/v1.0.15)，也可通过[分发平台](https://ygg.norns.cc.cd/d/com.norns.valhalla)按平台和架构下载。Windows 保留 v1.0.5，可通过 [微软商店](https://apps.microsoft.com/store/detail/9MZ8ML12WH8R?cid=DevShareMCLPCS) 安装；商店版本以 Microsoft Store 页面为准。
+最新 Android／Linux 包为 [v1.0.43](https://github.com/NornsInteractive/valhalla/releases/tag/v1.0.43)，也可通过 [APKPure](https://apkpure.com/p/com.norns.valhalla) 或 [分发平台](https://ygg.norns.cc.cd/d/com.norns.valhalla) 直接安装。Windows 可通过 [微软商店](https://apps.microsoft.com/store/detail/9MZ8ML12WH8R?cid=DevShareMCLPCS) 安装；商店版本以 Microsoft Store 页面为准。
 
 | 平台 | 安装方式 / 架构 | 下载 |
 | --- | --- | --- |
 | Windows | x64 商店版 | [微软商店下载](https://apps.microsoft.com/store/detail/9MZ8ML12WH8R?cid=DevShareMCLPCS) |
-| Windows | x64 安装版，v1.0.5 | [EXE 安装程序](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.5/valhalla-1.0.5-windows-x64-setup.exe) |
-| Windows | x64 便携版，v1.0.5 | [ZIP 压缩包](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.5/valhalla-v1.0.5-windows-x64.zip) |
-| Android | ARM64，多数现代手机，v1.0.7 | [arm64-v8a APK](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.7/valhalla-v1.0.7-android-arm64-v8a-signed-8.apk) |
-| Android | 32 位 ARM，v1.0.7 | [armeabi-v7a APK](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.7/valhalla-v1.0.7-android-armeabi-v7a-signed-8.apk) |
-| Android | x86_64 设备 / 模拟器，v1.0.7 | [x86_64 APK](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.7/valhalla-v1.0.7-android-x86_64-signed-8.apk) |
-| Linux | x64 完整目录包，v1.0.7 | [tar.gz 压缩包](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.7/valhalla-v1.0.7-linux-x64.tar.gz) |
+| Windows | x64 安装版 | [EXE 安装程序](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.5/valhalla-1.0.5-windows-x64-setup.exe) |
+| Windows | x64 便携版 | [ZIP 压缩包](https://github.com/NornsInteractive/valhalla/releases/download/v1.0.5/valhalla-v1.0.5-windows-x64.zip) |
+| Android | 全球分发 (APKPure) | [APKPure 页面](https://apkpure.com/p/com.norns.valhalla) |
+| Android | ARM64，多数现代手机 | [arm64-v8a APK](https://ygg.norns.cc.cd/d/com.norns.valhalla) |
+| Android | 32 位 ARM | [armeabi-v7a APK](https://ygg.norns.cc.cd/d/com.norns.valhalla) |
+| Android | x86_64 设备 / 模拟器 | [x86_64 APK](https://ygg.norns.cc.cd/d/com.norns.valhalla) |
+| Linux | x64 完整目录包 | [tar.gz 压缩包](https://ygg.norns.cc.cd/d/com.norns.valhalla) |
 
 ### Windows
 
