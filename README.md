@@ -4,6 +4,17 @@
 
 # Valhalla
 
+[English](README.en.md)
+
+## 第一次连接：从安全验证开始
+
+1. 准备自己管理且网络可达的 SSH 服务器，填写地址（例 `server.example.com`）、端口 `22`、用户名（例 `operator`），以及实际授权的密码或私钥。无需为测试开放新公网端口。
+2. 对照管理员经可信渠道提供的主机密钥指纹；发生变化应停止连接并核实，不能盲目接受。成功后先在终端运行只读 `pwd`、`ls` 或 `uptime` 核对机器与账号。
+3. 在文件管理器浏览该账号有权限的目录，用临时测试文件验证上传/下载，不要覆盖生产文件。Docker、systemd、Mosh、tmux 和 Agent 只在服务端相关工具安装且账号有权限时可用；涉及重启、删除、提权的操作先备份并确认。
+4. NAS 单独添加自己授权的 SFTP/WebDAV/SMB/Jellyfin/Emby 地址，首次使用先验证列表与一个小媒体文件。办公网络或公网故障优先核对 DNS、端口、凭据、证书与服务状态，不关闭密钥/证书验证。
+
+GitHub 的 [v1.0.43](https://github.com/NornsInteractive/valhalla/releases/tag/v1.0.43) 发布页提供三种 Android ABI APK、AAB、Linux x64 包和校验文件；商店和旧 Windows 安装包版本可能不同。
+
 **服务器运维管理工具**
 
 Valhalla 是基于 Flutter 开发的远程服务器管理客户端，主要面向 Windows 和 Android。通过 SSH 连接服务器，在一个应用中使用终端、管理文件与容器、查看系统状态，以及访问远端 AI Agent 和 NAS 媒体库。
